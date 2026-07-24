@@ -1,0 +1,762 @@
+{
+  "courses": [],
+  "exams": [
+    {
+      "id": "EXM-294",
+      "title": "Fma Christian Doctrine Presentation Course CBT Assessment",
+      "course": "Fma Christian Doctrine Presentation Course",
+      "duration": "45 mins",
+      "questions": 10,
+      "passRate": "100%",
+      "status": "Active",
+      "config": {
+        "passingScorePct": 70,
+        "shuffleQuestions": true,
+        "shuffleOptions": true,
+        "randomizeSelection": true,
+        "allowReview": true,
+        "allowBack": true,
+        "autoSubmit": true,
+        "startDate": "2026-07-22",
+        "endDate": "2026-12-31",
+        "active": true,
+        "generateCert": true
+      }
+    },
+    {
+      "id": "EXM-294",
+      "title": "Fma Christian Doctrine Presentation Course CBT Assessment",
+      "course": "Fma Christian Doctrine Presentation Course",
+      "duration": "45 mins",
+      "questions": 10,
+      "passRate": "100%",
+      "status": "Active",
+      "config": {
+        "passingScorePct": 70,
+        "shuffleQuestions": true,
+        "shuffleOptions": true,
+        "randomizeSelection": true,
+        "allowReview": true,
+        "allowBack": true,
+        "autoSubmit": true,
+        "startDate": "2026-07-22",
+        "endDate": "2026-12-31",
+        "active": true,
+        "generateCert": true
+      }
+    },
+    {
+      "id": "EXM-830",
+      "title": "Freedom Ministry Academy Course CBT Assessment",
+      "course": "Freedom Ministry Academy Course",
+      "duration": "45 mins",
+      "questions": 10,
+      "passRate": "100%",
+      "status": "Active",
+      "config": {
+        "passingScorePct": 70,
+        "shuffleQuestions": true,
+        "shuffleOptions": true,
+        "randomizeSelection": true,
+        "allowReview": true,
+        "allowBack": true,
+        "autoSubmit": true,
+        "startDate": "2026-07-22",
+        "endDate": "2026-12-31",
+        "active": true,
+        "generateCert": true
+      }
+    },
+    {
+      "id": "EXM-830",
+      "title": "Freedom Ministry Academy Course CBT Assessment",
+      "course": "Freedom Ministry Academy Course",
+      "duration": "45 mins",
+      "questions": 10,
+      "passRate": "100%",
+      "status": "Active",
+      "config": {
+        "passingScorePct": 70,
+        "shuffleQuestions": true,
+        "shuffleOptions": true,
+        "randomizeSelection": true,
+        "allowReview": true,
+        "allowBack": true,
+        "autoSubmit": true,
+        "startDate": "2026-07-22",
+        "endDate": "2026-12-31",
+        "active": true,
+        "generateCert": true
+      }
+    },
+    {
+      "id": "EXM-201",
+      "title": "Old Testament History & Prophets",
+      "course": "Biblical Foundations & Theology",
+      "duration": "45 mins",
+      "questions": 10,
+      "passRate": "94%",
+      "status": "Active",
+      "config": {
+        "passingScorePct": 70,
+        "shuffleQuestions": true,
+        "shuffleOptions": true,
+        "randomizeSelection": true,
+        "allowReview": true,
+        "allowBack": true,
+        "autoSubmit": true,
+        "startDate": "2026-07-22",
+        "endDate": "2026-12-31",
+        "active": true,
+        "generateCert": true
+      }
+    },
+    {
+      "id": "EXM-202",
+      "title": "Church Governance & Servant Leadership",
+      "course": "Leadership & Church Administration",
+      "duration": "30 mins",
+      "questions": 10,
+      "passRate": "91%",
+      "status": "Active",
+      "config": {
+        "passingScorePct": 70,
+        "shuffleQuestions": true,
+        "shuffleOptions": true,
+        "randomizeSelection": true,
+        "allowReview": true,
+        "allowBack": true,
+        "autoSubmit": true,
+        "startDate": "2026-07-22",
+        "endDate": "2026-12-31",
+        "active": true,
+        "generateCert": true
+      }
+    }
+  ],
+  "results": [
+    {
+      "id": "RES-501",
+      "studentName": "David Adebayo",
+      "studentId": "STD-501",
+      "email": "david.adebayo@faith.org",
+      "examTitle": "Old Testament History & Prophets",
+      "score": 92,
+      "status": "Passed",
+      "submittedAt": "2026-07-21 14:30",
+      "timeTaken": "24 mins"
+    },
+    {
+      "id": "RES-502",
+      "studentName": "Grace Okon",
+      "studentId": "STD-502",
+      "email": "grace.okon@faith.org",
+      "examTitle": "Old Testament History & Prophets",
+      "score": 86,
+      "status": "Passed",
+      "submittedAt": "2026-07-21 15:10",
+      "timeTaken": "31 mins"
+    },
+    {
+      "id": "RES-503",
+      "studentName": "Emmanuel Nnamdi",
+      "studentId": "STD-503",
+      "email": "emmanuel.n@faith.org",
+      "examTitle": "New Testament Epistles & Life of Christ",
+      "score": 95,
+      "status": "Passed",
+      "submittedAt": "2026-07-20 11:45",
+      "timeTaken": "26 mins"
+    }
+  ],
+  "questionBanks": {
+    "Biblical Foundations & Theology": [
+      {
+        "id": 1,
+        "question": "Which Book of the Bible describes the creation of the heavens and earth?",
+        "options": [
+          "Exodus",
+          "Genesis",
+          "Leviticus",
+          "Deuteronomy"
+        ],
+        "correctAnswer": 1,
+        "status": "Approved",
+        "difficulty": "Easy",
+        "moduleTag": "Module 1: Pentateuch"
+      },
+      {
+        "id": 2,
+        "question": "How many books are compiled in the New Testament canon?",
+        "options": [
+          "27",
+          "39",
+          "66",
+          "12"
+        ],
+        "correctAnswer": 0,
+        "status": "Approved",
+        "difficulty": "Easy",
+        "moduleTag": "Module 2: Gospels"
+      },
+      {
+        "id": 3,
+        "question": "Who authored most of the Epistles in the New Testament?",
+        "options": [
+          "Peter",
+          "John",
+          "Paul",
+          "James"
+        ],
+        "correctAnswer": 2,
+        "status": "Approved",
+        "difficulty": "Medium",
+        "moduleTag": "Module 3: Epistles"
+      },
+      {
+        "id": 4,
+        "question": "What is the primary spiritual focus of Christian Hermeneutics?",
+        "options": [
+          "Chronology",
+          "Exegesis & Interpretation",
+          "Speed reading",
+          "Public speaking"
+        ],
+        "correctAnswer": 1,
+        "status": "Approved",
+        "difficulty": "Hard",
+        "moduleTag": "Module 4: Hermeneutics"
+      },
+      {
+        "id": 5,
+        "question": "Which covenant did God establish with Abraham promising land and global blessing?",
+        "options": [
+          "Mosaic",
+          "Abrahamic",
+          "Davidic",
+          "Noahic"
+        ],
+        "correctAnswer": 1,
+        "status": "Approved",
+        "difficulty": "Medium",
+        "moduleTag": "Module 1: Pentateuch"
+      },
+      {
+        "id": 6,
+        "question": "What is the central message of the Gospel according to John 3:16?",
+        "options": [
+          "God's sacrificial love giving His Son for eternal life",
+          "Strict ritual legalism",
+          "Political liberation only",
+          "Ascetic isolation"
+        ],
+        "correctAnswer": 0,
+        "status": "Approved",
+        "difficulty": "Easy",
+        "moduleTag": "Module 2: Gospels"
+      },
+      {
+        "id": 7,
+        "question": "Which Old Testament prophet foresaw the Suffering Servant in Isaiah 53?",
+        "options": [
+          "Jeremiah",
+          "Ezekiel",
+          "Isaiah",
+          "Daniel"
+        ],
+        "correctAnswer": 2,
+        "status": "Approved",
+        "difficulty": "Medium",
+        "moduleTag": "Module 1: Prophets"
+      },
+      {
+        "id": 8,
+        "question": "What occurred at Pentecost in Acts Chapter 2?",
+        "options": [
+          "Outpouring of the Holy Spirit on believers",
+          "Building of Solomon's Temple",
+          "Exile to Babylon",
+          "Crossing of the Red Sea"
+        ],
+        "correctAnswer": 0,
+        "status": "Approved",
+        "difficulty": "Easy",
+        "moduleTag": "Module 3: Early Church"
+      },
+      {
+        "id": 9,
+        "question": "What doctrine defines God as three co-equal persons in one divine essence?",
+        "options": [
+          "Trinity",
+          "Monophysitism",
+          "Gnosticism",
+          "Arianism"
+        ],
+        "correctAnswer": 0,
+        "status": "Approved",
+        "difficulty": "Hard",
+        "moduleTag": "Module 4: Systematic Theology"
+      },
+      {
+        "id": 10,
+        "question": "Which apostle delivered the sermon on the Day of Pentecost?",
+        "options": [
+          "Peter",
+          "Paul",
+          "Barnabas",
+          "Thomas"
+        ],
+        "correctAnswer": 0,
+        "status": "Approved",
+        "difficulty": "Easy",
+        "moduleTag": "Module 3: Early Church"
+      }
+    ],
+    "Leadership & Church Administration": [
+      {
+        "id": 1,
+        "question": "What primary attribute did Jesus demonstrate at the Last Supper?",
+        "options": [
+          "Hierarchical power",
+          "Servant leadership (washing feet)",
+          "Financial accounting",
+          "Political diplomacy"
+        ],
+        "correctAnswer": 1,
+        "status": "Approved",
+        "difficulty": "Easy",
+        "moduleTag": "Module 1: Servant Leadership"
+      },
+      {
+        "id": 2,
+        "question": "Which biblical principle emphasizes financial accountability in ministry?",
+        "options": [
+          "Stewardship & Transparency",
+          "Secrecy",
+          "Speculation",
+          "Impulsive spending"
+        ],
+        "correctAnswer": 0,
+        "status": "Approved",
+        "difficulty": "Medium",
+        "moduleTag": "Module 2: Governance"
+      },
+      {
+        "id": 3,
+        "question": "What is the role of church elders in biblical leadership?",
+        "options": [
+          "Pastoral oversight & prayer",
+          "Financial profit speculation",
+          "Political lobbying",
+          "Building construction only"
+        ],
+        "correctAnswer": 0,
+        "status": "Approved",
+        "difficulty": "Hard",
+        "moduleTag": "Module 2: Governance"
+      },
+      {
+        "id": 4,
+        "question": "According to 1 Timothy 3, what is a primary qualification for an overseer?",
+        "options": [
+          "Above reproach and self-controlled",
+          "Wealthy status in society",
+          "Political influence",
+          "Aggressive debate skills"
+        ],
+        "correctAnswer": 0,
+        "status": "Approved",
+        "difficulty": "Medium",
+        "moduleTag": "Module 1: Pastoral Qualifications"
+      },
+      {
+        "id": 5,
+        "question": "How should leaders handle ministry conflict according to Matthew 18?",
+        "options": [
+          "Private reconciliation before public steps",
+          "Public shaming on social media",
+          "Ignoring grievances",
+          "Immediate termination"
+        ],
+        "correctAnswer": 0,
+        "status": "Approved",
+        "difficulty": "Easy",
+        "moduleTag": "Module 3: Conflict Resolution"
+      },
+      {
+        "id": 6,
+        "question": "What is the principle of spiritual delegation in Exodus 18 (Moses & Jethro)?",
+        "options": [
+          "Sharing administrative burdens with capable leaders",
+          "Centralizing all decisions to Moses",
+          "Disbanding all committees",
+          "Outsourcing prayer"
+        ],
+        "correctAnswer": 0,
+        "status": "Approved",
+        "difficulty": "Medium",
+        "moduleTag": "Module 2: Delegation"
+      },
+      {
+        "id": 7,
+        "question": "What is the primary objective of church discipline?",
+        "options": [
+          "Restoration of the believer and purity of the church",
+          "Punishment and public humilation",
+          "Financial fine collection",
+          "Expulsion without hope"
+        ],
+        "correctAnswer": 0,
+        "status": "Approved",
+        "difficulty": "Hard",
+        "moduleTag": "Module 3: Church Ethics"
+      },
+      {
+        "id": 8,
+        "question": "Which spiritual gift is focused on organizing and administering ministry work?",
+        "options": [
+          "Administration (Kubernesis)",
+          "Prophecy",
+          "Tongues",
+          "Miracles"
+        ],
+        "correctAnswer": 0,
+        "status": "Approved",
+        "difficulty": "Medium",
+        "moduleTag": "Module 1: Spiritual Gifts"
+      },
+      {
+        "id": 9,
+        "question": "How does Nehemiah model visionary leadership?",
+        "options": [
+          "By prayer, strategic planning, and communal mobilization",
+          "By issuing unconsulted edicts",
+          "By avoiding risk",
+          "By relying on foreign mercenaries"
+        ],
+        "correctAnswer": 0,
+        "status": "Approved",
+        "difficulty": "Medium",
+        "moduleTag": "Module 2: Strategic Vision"
+      },
+      {
+        "id": 10,
+        "question": "What is the pastoral responsibility regarding church financial tithes?",
+        "options": [
+          "Transparent accounting and faithful stewardship",
+          "Personal profit accumulation",
+          "Unmonitored spending",
+          "Hiding financial reports"
+        ],
+        "correctAnswer": 0,
+        "status": "Approved",
+        "difficulty": "Easy",
+        "moduleTag": "Module 2: Governance"
+      }
+    ],
+    "Freedom Ministry Academy Course": [
+      {
+        "id": 1,
+        "question": "What is the primary spiritual objective of Freedom Ministry Academy according to the course syllabus?",
+        "options": [
+          "Equipping believers for ministry service through sound biblical teaching",
+          "Focusing exclusively on administrative organizational structure",
+          "Historical analysis of ancient Near Eastern legal systems only",
+          "Secular conflict resolution and public relations strategy"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Core course objective for Freedom Ministry Academy",
+        "status": "Pending Review",
+        "difficulty": "Easy",
+        "moduleTag": "Module 1: Freedom Ministry Academy Core Foundations"
+      },
+      {
+        "id": 2,
+        "question": "Which core ministry principle is emphasized in the syllabus for Freedom Ministry Academy?",
+        "options": [
+          "Servant leadership and pastoral accountability",
+          "Hierarchical authority without spiritual mentoring",
+          "Financial speculation and unverified budgeting",
+          "Impulsive decision-making without elder review"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Ministry governance standard for Freedom Ministry Academy",
+        "status": "Pending Review",
+        "difficulty": "Medium",
+        "moduleTag": "Module 2: Biblical Exegesis & Interpretation"
+      },
+      {
+        "id": 3,
+        "question": "How does Freedom Ministry Academy address biblical interpretation and hermeneutics?",
+        "options": [
+          "Through historical-grammatical exegesis in cultural context",
+          "By disregarding original language syntax",
+          "By prioritizing modern secular philosophical trends",
+          "Through allegory without historical anchoring"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Hermeneutical standard for Freedom Ministry Academy",
+        "status": "Pending Review",
+        "difficulty": "Hard",
+        "moduleTag": "Module 3: Leadership Principles & Practical Application"
+      },
+      {
+        "id": 4,
+        "question": "What role does personal spiritual discipline play in Freedom Ministry Academy?",
+        "options": [
+          "It forms the foundation of pastoral effectiveness and integrity",
+          "It is considered secondary to public speaking skills",
+          "It is optional for ministry leaders",
+          "It is replaced by administrative efficiency"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Spiritual formation objective",
+        "status": "Pending Review",
+        "difficulty": "Easy",
+        "moduleTag": "Module 4: Pastoral Ministry Integration"
+      },
+      {
+        "id": 5,
+        "question": "What is the expected outcome for students completing Freedom Ministry Academy?",
+        "options": [
+          "Practical competence in teaching, pastoral care, and leadership",
+          "Theoretical knowledge without practical application",
+          "Secular accreditation only",
+          "Memorization without contextual understanding"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Practical learning outcome",
+        "status": "Pending Review",
+        "difficulty": "Medium",
+        "moduleTag": "Module 1: Freedom Ministry Academy Core Foundations"
+      },
+      {
+        "id": 6,
+        "question": "According to Freedom Ministry Academy, how should conflict resolution be managed in ministry?",
+        "options": [
+          "Following the biblical pattern in Matthew 18 with grace and truth",
+          "Through public confrontation without private dialogue",
+          "By ignoring grievances until they resolve spontaneously",
+          "Through legal litigation in civil courts"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Ministry conflict resolution protocol",
+        "status": "Pending Review",
+        "difficulty": "Hard",
+        "moduleTag": "Module 2: Biblical Exegesis & Interpretation"
+      },
+      {
+        "id": 7,
+        "question": "Which testament foundation is given primary emphasis in Freedom Ministry Academy?",
+        "options": [
+          "Integrated study of Old and New Testament covenants",
+          "Old Testament historical narratives exclusively",
+          "New Testament Epistles without Old Testament background",
+          "Apocryphal writings only"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Biblical canonical integration",
+        "status": "Pending Review",
+        "difficulty": "Easy",
+        "moduleTag": "Module 3: Leadership Principles & Practical Application"
+      },
+      {
+        "id": 8,
+        "question": "How does Freedom Ministry Academy evaluate effective church administration?",
+        "options": [
+          "By faithful stewardship, transparency, and servant leadership",
+          "By attendance volume alone regardless of spiritual health",
+          "By financial accumulation without community impact",
+          "By rigid bureaucracy without pastoral care"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Church administration standard",
+        "status": "Pending Review",
+        "difficulty": "Medium",
+        "moduleTag": "Module 4: Pastoral Ministry Integration"
+      },
+      {
+        "id": 9,
+        "question": "What is the ministry standard for moral integrity presented in Freedom Ministry Academy?",
+        "options": [
+          "Above reproach, holding to the faith with a clear conscience",
+          "Flexible ethics based on local culture",
+          "Strict adherence only when under public observation",
+          "Disregarding personal conduct if preaching is eloquent"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Pastoral ethics requirement",
+        "status": "Pending Review",
+        "difficulty": "Hard",
+        "moduleTag": "Module 1: Freedom Ministry Academy Core Foundations"
+      },
+      {
+        "id": 10,
+        "question": "How are students evaluated in the final CBT examination for Freedom Ministry Academy?",
+        "options": [
+          "Through comprehensive assessment of biblical knowledge and practical application",
+          "Through attendance verification only",
+          "By submission of unreviewed essays",
+          "Through peer popularity voting"
+        ],
+        "correctAnswer": 0,
+        "explanation": "CBT evaluation methodology",
+        "status": "Pending Review",
+        "difficulty": "Easy",
+        "moduleTag": "Module 2: Biblical Exegesis & Interpretation"
+      }
+    ],
+    "Fma Christian Doctrine Presentation Course": [
+      {
+        "id": 1,
+        "question": "What is the primary spiritual objective of Fma Christian Doctrine Presentation according to the course syllabus?",
+        "options": [
+          "Equipping believers for ministry service through sound biblical teaching",
+          "Focusing exclusively on administrative organizational structure",
+          "Historical analysis of ancient Near Eastern legal systems only",
+          "Secular conflict resolution and public relations strategy"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Core course objective for Fma Christian Doctrine Presentation",
+        "status": "Pending Review",
+        "difficulty": "Easy",
+        "moduleTag": "Module 1: Fma Christian Doctrine Presentation Core Foundations"
+      },
+      {
+        "id": 2,
+        "question": "Which core ministry principle is emphasized in the syllabus for Fma Christian Doctrine Presentation?",
+        "options": [
+          "Servant leadership and pastoral accountability",
+          "Hierarchical authority without spiritual mentoring",
+          "Financial speculation and unverified budgeting",
+          "Impulsive decision-making without elder review"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Ministry governance standard for Fma Christian Doctrine Presentation",
+        "status": "Pending Review",
+        "difficulty": "Medium",
+        "moduleTag": "Module 2: Biblical Exegesis & Interpretation"
+      },
+      {
+        "id": 3,
+        "question": "How does Fma Christian Doctrine Presentation address biblical interpretation and hermeneutics?",
+        "options": [
+          "Through historical-grammatical exegesis in cultural context",
+          "By disregarding original language syntax",
+          "By prioritizing modern secular philosophical trends",
+          "Through allegory without historical anchoring"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Hermeneutical standard for Fma Christian Doctrine Presentation",
+        "status": "Pending Review",
+        "difficulty": "Hard",
+        "moduleTag": "Module 3: Leadership Principles & Practical Application"
+      },
+      {
+        "id": 4,
+        "question": "What role does personal spiritual discipline play in Fma Christian Doctrine Presentation?",
+        "options": [
+          "It forms the foundation of pastoral effectiveness and integrity",
+          "It is considered secondary to public speaking skills",
+          "It is optional for ministry leaders",
+          "It is replaced by administrative efficiency"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Spiritual formation objective",
+        "status": "Pending Review",
+        "difficulty": "Easy",
+        "moduleTag": "Module 4: Pastoral Ministry Integration"
+      },
+      {
+        "id": 5,
+        "question": "What is the expected outcome for students completing Fma Christian Doctrine Presentation?",
+        "options": [
+          "Practical competence in teaching, pastoral care, and leadership",
+          "Theoretical knowledge without practical application",
+          "Secular accreditation only",
+          "Memorization without contextual understanding"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Practical learning outcome",
+        "status": "Pending Review",
+        "difficulty": "Medium",
+        "moduleTag": "Module 1: Fma Christian Doctrine Presentation Core Foundations"
+      },
+      {
+        "id": 6,
+        "question": "According to Fma Christian Doctrine Presentation, how should conflict resolution be managed in ministry?",
+        "options": [
+          "Following the biblical pattern in Matthew 18 with grace and truth",
+          "Through public confrontation without private dialogue",
+          "By ignoring grievances until they resolve spontaneously",
+          "Through legal litigation in civil courts"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Ministry conflict resolution protocol",
+        "status": "Pending Review",
+        "difficulty": "Hard",
+        "moduleTag": "Module 2: Biblical Exegesis & Interpretation"
+      },
+      {
+        "id": 7,
+        "question": "Which testament foundation is given primary emphasis in Fma Christian Doctrine Presentation?",
+        "options": [
+          "Integrated study of Old and New Testament covenants",
+          "Old Testament historical narratives exclusively",
+          "New Testament Epistles without Old Testament background",
+          "Apocryphal writings only"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Biblical canonical integration",
+        "status": "Pending Review",
+        "difficulty": "Easy",
+        "moduleTag": "Module 3: Leadership Principles & Practical Application"
+      },
+      {
+        "id": 8,
+        "question": "How does Fma Christian Doctrine Presentation evaluate effective church administration?",
+        "options": [
+          "By faithful stewardship, transparency, and servant leadership",
+          "By attendance volume alone regardless of spiritual health",
+          "By financial accumulation without community impact",
+          "By rigid bureaucracy without pastoral care"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Church administration standard",
+        "status": "Pending Review",
+        "difficulty": "Medium",
+        "moduleTag": "Module 4: Pastoral Ministry Integration"
+      },
+      {
+        "id": 9,
+        "question": "What is the ministry standard for moral integrity presented in Fma Christian Doctrine Presentation?",
+        "options": [
+          "Above reproach, holding to the faith with a clear conscience",
+          "Flexible ethics based on local culture",
+          "Strict adherence only when under public observation",
+          "Disregarding personal conduct if preaching is eloquent"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Pastoral ethics requirement",
+        "status": "Pending Review",
+        "difficulty": "Hard",
+        "moduleTag": "Module 1: Fma Christian Doctrine Presentation Core Foundations"
+      },
+      {
+        "id": 10,
+        "question": "How are students evaluated in the final CBT examination for Fma Christian Doctrine Presentation?",
+        "options": [
+          "Through comprehensive assessment of biblical knowledge and practical application",
+          "Through attendance verification only",
+          "By submission of unreviewed essays",
+          "Through peer popularity voting"
+        ],
+        "correctAnswer": 0,
+        "explanation": "CBT evaluation methodology",
+        "status": "Pending Review",
+        "difficulty": "Easy",
+        "moduleTag": "Module 2: Biblical Exegesis & Interpretation"
+      }
+    ]
+  }
+}

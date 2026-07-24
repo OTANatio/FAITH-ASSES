@@ -1,0 +1,102 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+// ==========================================
+// 1. ADMIN DOMAIN (Administrative Control)
+// ==========================================
+
+model AdminUser {
+  id        String   @id @default(uuid())
+  username  String   @unique
+  email     String   @unique
+  name      String   @default("Administrator")
+  password  String   @default("admin123")
+  createdAt DateTime @default(now())
+}
+
+model Course {
+  id             String     @id
+  title          String     @unique
+  lecturerName   String?
+  courseCode     String?
+  category       String     @default("Ministry Core")
+  lessons        Int        @default(10)
+  students       Int        @default(0)
+  status         String     @default("Active")
+  sourceFile     String?
+  questionsCount Int        @default(100)
+  createdAt      DateTime   @default(now())
+  updatedAt      DateTime   @updatedAt
+  questions      Question[]
+}
+
+model Question {
+  id            Int      @id @default(autoincrement())
+  question      String
+  options       String   // Stored as JSON array string
+  correctAnswer Int
+  explanation   String?
+  status        String   @default("Approved")
+  difficulty    String   @default("Medium")
+  moduleTag     String?
+  courseId      String
+  course        Course   @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  createdAt     DateTime @default(now())
+}
+
+model Exam {
+  id          String   @id
+  title       String
+  description String?
+  course      String   // Summary of included courses
+  courses     String   // Stored as JSON array string of selected course titles
+  duration    String   @default("60 mins")
+  questions   Int      @default(100)
+  passRate    String   @default("100%")
+  status      String   @default("Active")
+  config      String?  // Stored as JSON string of ExamConfig
+  createdAt   DateTime @default(now())
+  results     Result[]
+}
+
+// ==========================================
+// 2. STUDENT DOMAIN (Student Portal)
+// ==========================================
+
+model Student {
+  id          String   @id @default(uuid())
+  studentId   String   @unique
+  name        String
+  email       String   @unique
+  password    String   @default("student123")
+  createdAt   DateTime @default(now())
+  results     Result[]
+}
+
+// ==========================================
+// 3. INTER-DOMAIN BRIDGE (CBT Results & Submissions)
+// ==========================================
+
+model Result {
+  id          String   @id
+  studentName String
+  studentId   String
+  email       String
+  examTitle   String
+  score       Float
+  status      String   // "Passed" | "Failed"
+  submittedAt String
+  timeTaken   String?
+  createdAt   DateTime @default(now())
+
+  // Inter-domain relations
+  studentRef  Student? @relation(fields: [studentId], references: [studentId], onDelete: Cascade)
+  examRef     Exam?    @relation(fields: [examId], references: [id], onDelete: Cascade)
+  examId      String?
+}
