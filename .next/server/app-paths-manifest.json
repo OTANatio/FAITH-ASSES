@@ -1,14 +1,16 @@
 {
-  "/api/courses/route": "app/api/courses/route.js",
+  "/student/page": "app/student/page.js",
+  "/cbt/page": "app/cbt/page.js",
+  "/student/login/page": "app/student/login/page.js",
   "/api/exams/route": "app/api/exams/route.js",
+  "/api/exams/generate/route": "app/api/exams/generate/route.js",
+  "/api/auth/login/route": "app/api/auth/login/route.js",
+  "/api/courses/route": "app/api/courses/route.js",
   "/api/results/route": "app/api/results/route.js",
   "/page": "app/page.js",
-  "/api/auth/login/route": "app/api/auth/login/route.js",
-  "/student/login/page": "app/student/login/page.js",
-  "/student/page": "app/student/page.js",
-  "/admin/courses/page": "app/admin/courses/page.js",
   "/admin/overview/page": "app/admin/overview/page.js",
-  "/admin/page": "app/admin/page.js",
   "/admin/exams/page": "app/admin/exams/page.js",
-  "/admin/analytics/page": "app/admin/analytics/page.js"
+  "/admin/login/page": "app/admin/login/page.js",
+  "/admin/page": "app/admin/page.js",
+  "/admin/courses/page": "app/admin/courses/page.js"
 }
